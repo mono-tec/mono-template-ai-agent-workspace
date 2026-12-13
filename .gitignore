@@ -1,0 +1,14 @@
+/projects/
+/work/
+/artifacts/
+/logs/
+/repositories/
+/token/
+/credentials/
+**/credentials/*
+!/templates/project/credentials/README.md
+*.env
+*.keystore
+*.jks
+*.pem
+*.key
